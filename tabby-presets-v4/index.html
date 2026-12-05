@@ -88,32 +88,6 @@ h1{font-size:clamp(27px,3.7vw,43px);letter-spacing:-1.5px;margin:12px 0 10px;fon
 </section>
 <section class="footer-block" id="g4ReferenceSection"><div class="kicker">06 / VERIFIED SUCCESS REFERENCE</div><h3 class="section-title">G4 성공 원본 · 별도 보관</h3><p>실제로 성공한 7.68초 원본 전체를 수정 없이 보관했어요. 여기에는 시선전환까지 포함되어 있지만, 새 카메라 프리셋과 9번 체크박스는 독립적으로 선택할 수 있습니다.</p><div class="preview-actions"><button class="button" id="g4Open" type="button">G4 성공 원문 전체 보기</button><button class="button" id="g4Copy" type="button">G4 성공 원문 전체 복사</button></div><p class="small" id="g4Status" aria-live="polite"></p></section>
 <p class="small" style="margin-top:21px">원본 전체 보기 창에서는 AI 스튜디오에서 받은 해당 TXT 전체를 변형 없이 보여주고, 선택한 발췌문이 포함된 위치를 강조합니다. 원본 복사와 촬영값 조합 복사는 완전히 별개입니다.<br/>원문 출처와 샷 번호는 각 선택 영역에 표시됩니다. 다른 샷의 앵글·무빙·조명을 조합할 수 있으나 원래 함께 사용된 조합이 아닐 수 있습니다. 배경·감정·음악 타이밍은 별도의 MV 작성 스킬에서 적용합니다.</p>
-
-<section class="section light-block" id="band-episodes" aria-labelledby="bandEpisodesTitle">
-<header class="sec-head"><div class="kicker">BAND EPISODES</div><h2 id="bandEpisodesTitle">밴드 에피소드</h2><p class="sec-sub">태비 멤버들의 짧은 대화와 장면을 보관합니다.</p></header>
-<div class="form"><h3>태준과 렌 · 슈퍼스타의 옷</h3><p class="sec-sub">태준은 끝까지 담담하게, 렌은 혼자 발끈하는 장면.</p></div>
-<pre id="episodeSuperstarText" class="result">태준: 나 궁금한 게 있어.
-
-렌: 뭔데?
-
-태준: 너는 왜… 맨날 옷을 그렇게 입어?
-
-렌: 어?????
-
-태준: 아니, 좀…
-
-(태준의 시선이 렌의 옷을 천천히 훑는다.)
-(렌은 은근히 포즈를 잡는다.)
-
-태준: …눈이 바빠.
-
-렌: 야! 원래 슈퍼스타는 튀게 입는 거야!!!
-
-태준: 아… 옷이 먼저 데뷔했구나.
-
-렌: 야.</pre>
-<div class="buttons"><button class="button primary" type="button" id="episodeSuperstarCopy">대화 전체 복사</button><span id="episodeSuperstarStatus" role="status" aria-live="polite"></span></div>
-</section>
 </main>
 <dialog id="sourceDialog" class="viewer-dialog" aria-labelledby="sourceTitle">
   <div class="viewer-shell">
@@ -300,18 +274,6 @@ q('#sourceFind').addEventListener('input',e=>findAndHighlight(e.target.value,tru
 q('#sourceCopy').addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(activeText); status.textContent='원본 TXT 전체를 그대로 복사했습니다.';}
   catch(e){const t=document.createElement('textarea');t.value=activeText;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();const ok=document.execCommand('copy');t.remove();status.textContent=ok?'원본 TXT 전체를 그대로 복사했습니다.':'클립보드 권한이 없습니다. 원문 영역에서 직접 복사해 주세요.';}
-});
-})();
-</script>
-
-<script>
-(()=>{
-const button=document.getElementById('episodeSuperstarCopy');
-const status=document.getElementById('episodeSuperstarStatus');
-button.addEventListener('click',async()=>{
-const text=document.getElementById('episodeSuperstarText').textContent;
-try{await navigator.clipboard.writeText(text);status.textContent='대화 전체를 복사했습니다.';}
-catch(e){const field=document.createElement('textarea');field.value=text;field.style.cssText='position:fixed;opacity:0';document.body.appendChild(field);field.select();const ok=document.execCommand('copy');field.remove();status.textContent=ok?'대화 전체를 복사했습니다.':'본문을 선택해 복사해 주세요.';}
 });
 })();
 </script>
