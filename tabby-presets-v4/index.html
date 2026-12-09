@@ -86,6 +86,7 @@ h1{font-size:clamp(27px,3.7vw,43px);letter-spacing:-1.5px;margin:12px 0 10px;fon
 <div class="preview-heading"><h3>최종 복사 미리보기</h3><span class="small" id="combinationNote"></span></div><pre id="combinedOutput" class="result" aria-live="polite"></pre>
 <div class="preview-actions"><button class="button primary" id="allCopy" type="button">선택한 프롬프트 전체 복사</button><button class="button" id="sameSource" type="button">같은 원본 촬영값으로 맞추기</button></div>
 </section>
+<section class="footer-block" id="universalSheetSection"><div class="kicker">CHARACTER SHEETS</div><h3 class="section-title">범용 얼굴 3분할 · 캐릭터시트</h3><p>특정 인물의 외형을 강제하지 않고 첨부 참조에 실제로 존재하는 특징과 액세서리만 유지하는 최신 범용 템플릿입니다. 촬영 원본과 별도로 사용하세요.</p><div class="preview-actions"><a class="button" href="/prompt-library/">최신 범용 캐릭터시트 프롬프트 열기</a></div></section>
 <section class="footer-block" id="g4ReferenceSection"><div class="kicker">06 / VERIFIED SUCCESS REFERENCE</div><h3 class="section-title">G4 성공 원본 · 별도 보관</h3><p>실제로 성공한 7.68초 원본 전체를 수정 없이 보관했어요. 여기에는 시선전환까지 포함되어 있지만, 새 카메라 프리셋과 9번 체크박스는 독립적으로 선택할 수 있습니다.</p><div class="preview-actions"><button class="button" id="g4Open" type="button">G4 성공 원문 전체 보기</button><button class="button" id="g4Copy" type="button">G4 성공 원문 전체 복사</button></div><p class="small" id="g4Status" aria-live="polite"></p></section>
 <p class="small" style="margin-top:21px">원본 전체 보기 창에서는 AI 스튜디오에서 받은 해당 TXT 전체를 변형 없이 보여주고, 선택한 발췌문이 포함된 위치를 강조합니다. 원본 복사와 촬영값 조합 복사는 완전히 별개입니다.<br/>원문 출처와 샷 번호는 각 선택 영역에 표시됩니다. 다른 샷의 앵글·무빙·조명을 조합할 수 있으나 원래 함께 사용된 조합이 아닐 수 있습니다. 배경·감정·음악 타이밍은 별도의 MV 작성 스킬에서 적용합니다.</p>
 </main>
@@ -142,7 +143,8 @@ const CHARACTERS=`@1: TAEJUN, vocalist and rhythm guitarist, lean build, short n
 @7: his glossy black Fender Precision Bass, black pickguard, maple neck, rosewood fretboard, exactly four strings. 100% matches the reference.
 @8: MUJIN, drummer, shaved head, thin dark-lens sunglasses, black suit over a black shirt. 100% matches the reference.
 @9: natural light hickory drumsticks in his hands.
-@10: the four musicians' relative heights and proportions.`;
+@10: the four musicians' relative heights and proportions.
+Preserve only the appearance, distinctive features and accessories actually shown in each assigned character reference, except for explicitly requested changes. Do not invent additional features or accessories.`;
 const OUTDOOR=`A light natural breeze gently moves the band members' hair and loose clothing.
 REN's bleached-blond hair and IAN's fringe sway subtly and naturally in the breeze.
 No exaggerated wind or unnatural hair movement.`;
