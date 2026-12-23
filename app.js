@@ -1,9 +1,11 @@
 const projects=[
- {"id":"character-school","youtubeOnly":true,"title":"[캐릭터영상] 형, 학교 다닐 때 애들이 많이 괴롭혔어요?","video":"l_DonuYlJzQ","category":"Character Film","sub":"캐릭터영상","description":"캐릭터 영상입니다.","introLines":["형, 학교 다닐 때","애들이 많이 괴롭혔어요?"],"thumbnail":"thumb-l_DonuYlJzQ.jpg"},
- {"id":"ramen-ep1","youtubeOnly":true,"title":"시트콤이 된 AI 로판《제 라면인데요》| EP1. 거식증 황태자가 한국 라면을 만나면?","video":"h0FBKfFp8W4","category":"AI / Sitcom","sub":"AI 로판 시트콤 · EP1","description":"한국 라면을 만난 황태자의 이야기를 담은 AI 로판 시트콤입니다.","introLines":["제 라면인데요","EP1"],"thumbnail":"thumb-h0FBKfFp8W4.jpg"},
- {"id":"jpop-growing-up","youtubeOnly":true,"title":"JPOP 뮤직 비디오 | 大人になるって…","video":"b09W-XANjco","category":"Music Video / JPOP","sub":"JPOP 뮤직 비디오","description":"JPOP 뮤직 비디오입니다.","introLines":["大人になるって…"],"introStyle":"music-video","thumbnail":"thumb-b09W-XANjco.jpg"},
+ {"id":"after-eden-prologue","title":"[AI BL] AFTER EDEN 프롤로그 | GUIDING IS NOT LOVE","video":"SpL7X5nf2Mc","category":"AI / Drama","sub":"AFTER EDEN · 프롤로그","description":"AI 드라마 《AFTER EDEN》의 프롤로그입니다.","thumbnail":"https://i.ytimg.com/vi/SpL7X5nf2Mc/hqdefault.jpg","simpleTitle":"AFTER EDEN"},
+ {"id":"character-school","title":"[캐릭터영상] 형, 학교 다닐 때 애들이 많이 괴롭혔어요?","video":"l_DonuYlJzQ","category":"Character Film","sub":"캐릭터영상","description":"캐릭터 영상입니다.","introLines":["형, 학교 다닐 때","애들이 많이 괴롭혔어요?"],"thumbnail":"thumb-l_DonuYlJzQ.jpg","simpleTitle":"형, 학교 다닐 때 애들이 많이 괴롭혔어요?"},
+ {"id":"ramen-ep1","title":"시트콤이 된 AI 로판《제 라면인데요》| EP1. 거식증 황태자가 한국 라면을 만나면?","video":"h0FBKfFp8W4","category":"AI / Sitcom","sub":"AI 로판 시트콤 · EP1","description":"한국 라면을 만난 황태자의 이야기를 담은 AI 로판 시트콤입니다.","introLines":["제 라면인데요","EP1"],"thumbnail":"thumb-h0FBKfFp8W4.jpg","simpleTitle":"제 라면인데요"},
+ {"id":"jpop-growing-up","title":"JPOP 뮤직 비디오 | 大人になるって…","video":"b09W-XANjco","category":"Music Video / JPOP","sub":"JPOP 뮤직 비디오","description":"JPOP 뮤직 비디오입니다.","introLines":["大人になるって…"],"introStyle":"music-video","thumbnail":"thumb-b09W-XANjco.jpg","simpleTitle":"大人になるって…"},
  {"id":"i-had-parents-too","title":"나도 엄마 아빠가 있었다","video":"rXNnjX-vaoY","category":"AI / Story Film","sub":"보육시설에서 자란 대기업 직장인의 사연","description":"인터넷에 공개된 사연을 각색해 만든 AI 영상입니다.","thumbnail":"thumb-NpywuMMRNRg.jpg","introLines":["나도 엄마 아빠가 있었다"]},
-{"id":"drama-title","title":"참교육","video":"w1jaPouVebc","category":"Motion / Title Sequence","sub":"드라마타이틀","style":"drama","art":"TITLE","small":"A STORY BEGINS","description":"「참교육」 드라마타이틀 제작 실습 영상입니다\n에프터이펙트로 제작하였습니다.","overviewTitle":"드라마 &lt;참교육&gt; 타이틀"},{"id":"ai-film","title":"지진안전 AI공모전","video":"Ae-iBxDwNfI","vertical":true,"category":"AI / Promotional Film","sub":"AI 홍보영상 · Shorts","style":"ai","art":"IMAGINE.","small":"IDEA INTO MOTION","description":"지진안전을 주제로 한 AI 영상입니다.\n행정안전부에서 주최한 지진안전 AI공모전에\n팀작업으로 출품한 작품으로, 장려상을 수상했습니다.","overviewTitle":"행정안전부 지진안전 AI공모전"},
+ {"id":"drama-title","title":"참교육","video":"w1jaPouVebc","category":"Motion / Title Sequence","sub":"드라마타이틀","style":"drama","art":"TITLE","small":"A STORY BEGINS","description":"「참교육」 드라마타이틀 제작 실습 영상입니다\n에프터이펙트로 제작하였습니다.","overviewTitle":"드라마 &lt;참교육&gt; 타이틀"},
+ {"id":"ai-film","title":"지진안전 AI공모전","video":"Ae-iBxDwNfI","vertical":true,"category":"AI / Promotional Film","sub":"AI 홍보영상 · Shorts","style":"ai","art":"IMAGINE.","small":"IDEA INTO MOTION","description":"지진안전을 주제로 한 AI 영상입니다.\n행정안전부에서 주최한 지진안전 AI공모전에\n팀작업으로 출품한 작품으로, 장려상을 수상했습니다.","overviewTitle":"행정안전부 지진안전 AI공모전"},
  {"id":"choose-me-ep1","title":"날 선택해 줘 M/V","video":"jgrYoFFZbEc","category":"AI / Music Video","sub":"조회수가 계급인 더러운 세상 · SF 드라마 뮤직비디오","description":"조회수가 전부인 미래 사회를 그린 SF 드라마 겸 뮤직비디오입니다.\n영상과 노래 모두 AI로 제작했습니다.","thumbnail":"thumb-jgrYoFFZbEc.jpg","introLines":["날 선택해 줘","M/V"],"introStyle":"music-video"},
  {"id":"music-video","title":"기쁨, 슬픔, 아름다운 마음","video":"BQVcTFw7k4Q","category":"Film / Music Video","sub":"AKMU × 이터널 선샤인 · 뮤직비디오 편집","style":"music","art":"MUSIC<br>VIDEO","small":"RHYTHM · VISUAL · STORY","description":"악동뮤지션의 「기쁨, 슬픔, 아름다운 마음」과 영화 「이터널 선샤인」을 연결한 가사 영상입니다.\n프리미어프로로 편집했습니다.","overviewTitle":"기쁨, 슬픔, 아름다운 마음 MV"}
 ];
@@ -117,6 +119,14 @@ function galleryMetrics(){const mobile=window.innerWidth<=700;return {width:wind
                 requestAnimationFrame(redraw);
             }
             image.addEventListener('load', upload);
+            image.addEventListener('error', () => {
+                if (image.crossOrigin) {
+                    image.removeAttribute('crossorigin');
+                    const url = image.src;
+                    image.src = '';
+                    image.src = url;
+                }
+            }, {once:true});
             image.loading = 'eager';
             if (image.complete) upload();
             return entry;
@@ -215,13 +225,11 @@ function toolbar(label){return `<div class="toolbar"><a href="#work">↖ All wor
 
 let introTimer, introCleanup;
 function designedIntro(p){
- const content={
-  'character-school': '<div class="film-rule"></div><p class="intro-kicker">A CHARACTER FILM</p><h1 class="designed-title"><span class="quote-lead">형, 학교 다닐 때</span><span>애들이 많이</span><span>괴롭혔어요?</span></h1><p class="intro-caption">한마디로 시작되는 이야기</p>',
-  'ramen-ep1': '<p class="intro-kicker">AI ROMANCE FANTASY · SITCOM</p><div class="episode-seal">EP. <b>01</b></div><h1 class="designed-title"><span>제 라면</span><span>인데요<span class="title-dot">.</span></span></h1><p class="intro-caption">거식증 황태자가 한국 라면을 만나면?</p><span class="title-ornament" aria-hidden="true">✦</span>',
-  'jpop-growing-up': '<p class="intro-kicker">JPOP / MUSIC VIDEO</p><div class="growing-orbit" aria-hidden="true"></div><h1 class="designed-title" lang="ja"><span>大人に</span><span>なるって<span class="ellipsis">…</span></span></h1><p class="intro-caption">大人になるって…<span>어른이 된다는 건</span></p>'
- }[p.id];
- if(!content)return '';
- return '<div class="project-intro designed-intro intro-'+p.id+'"><div class="intro-top"><span>EJ / SELECTED WORK</span><button type="button" class="intro-skip">영상 바로 보기 ↘</button></div><div class="intro-composition">'+content+'</div><div class="intro-bottom"><span>'+p.category+'</span><span>'+String(projects.indexOf(p)+1).padStart(2,'0')+' / 08</span></div><div class="intro-progress" aria-hidden="true"></div></div>';
+ if(!p.simpleTitle)return '';
+ const title=p.simpleTitle;
+ const escaped=title.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+ const size=p.id==='character-school'?'4.1cqw':'10cqw';
+ return '<div class="project-intro simple-intro"><div class="intro-top"><span>EJ / SELECTED WORK</span><button type="button" class="intro-skip">영상 바로 보기 ↘</button></div><div class="intro-title simple-intro-title" style="--title-size:'+size+'">'+escaped+'</div><div class="intro-bottom"><span>'+p.category+'</span><span>'+String(projects.indexOf(p)+1).padStart(2,'0')+' / '+String(projects.length).padStart(2,'0')+'</span></div></div>';
 }
 function introMarkup(p){
  const designed=designedIntro(p);if(designed)return designed;
